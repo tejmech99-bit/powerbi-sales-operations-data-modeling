@@ -4,13 +4,13 @@ End-to-end Power BI project covering data cleaning, Power Query transformations,
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 The goal of this project is to turn a complex, multi-table business dataset into a reliable analytical model. The focus is on **building the right foundation first** (clean data, a strong data model, accurate measures and validation) before building dashboards.
 
 **Business areas covered:** sales, customers, products, orders, invoices, payments, shipments, inventory, marketing campaigns, promotions, sales targets and geography.
 
-## 🛠️ Tools & Skills
+##  Tools & Skills
 
 | Area | Details |
 |---|---|
@@ -23,7 +23,7 @@ The goal of this project is to turn a complex, multi-table business dataset into
 
 ---
 
-## 🏗️ Data Model
+##  Data Model
 
 A star schema with **6 fact tables** and shared dimensions.
 
@@ -42,7 +42,7 @@ A star schema with **6 fact tables** and shared dimensions.
 
 ---
 
-## 🧹 Power Query Pipeline
+##  Power Query Pipeline
 
 34 queries organized into four layers:
 
@@ -71,7 +71,7 @@ A star schema with **6 fact tables** and shared dimensions.
 
 ---
 
-## 🧮 DAX Measures
+##  DAX Measures
 
 A dedicated `_measure` table with reusable measures:
 
@@ -83,19 +83,15 @@ A dedicated `_measure` table with reusable measures:
 | `total_active_customer` | Number of active customers |
 | `average_order_to_pay` | Average days from order to payment |
 
-✏️ *Edit the descriptions to match your DAX. You can also add a code block for one or two key measures.*
-
 ---
 
-## 🔐 Row-Level Security
+##  Row-Level Security
 
 - A `security` table maps each **region** to a **user email**
 - The table filters `dim_customer` by region, so users see only their own region's data
-- ✏️ *Add how you tested it (Modeling → View as), if you did.*
-
 ---
 
-## ✅ Data Validation
+##  Data Validation
 
 A validation report page was used to check the model before building final dashboards:
 
@@ -113,7 +109,7 @@ A validation report page was used to check the model before building final dashb
 
 ---
 
-## 💡 Key Learnings
+##  Key Learnings
 
 - A good-looking dashboard does not guarantee correct analysis
 - Data quality and model design come before visuals
@@ -123,7 +119,7 @@ A validation report page was used to check the model before building final dashb
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 powerbi-sales-operations-data-modeling/
